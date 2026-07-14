@@ -1,0 +1,22 @@
+name: DadaHome
+version: 1.0.1
+main: it.dadasmp.home.DadaHomePlugin
+api-version: "1.20"
+author: DadaSMP
+commands:
+  home:
+    description: Apri il pannello home
+    usage: /home
+    aliases: [homes]
+  t:
+    description: Comandi rapidi DadaSMP
+    usage: /t home
+permissions:
+  dadahome.use:
+    default: true
+  dadahome.admin:
+    default: op
+  dadahome.slots.1:
+    default: true
+  dadahome.slots.2:
+    default: true
